@@ -7,4 +7,5 @@
 ##### Platforms
 * [Aeroquad](http://aeroquad.com/content.php)
 * Arduino ([convert to C++](http://blah.winsmarts.com/2013-4-SkyDrive__An_office_file_needs_your_attention.aspx), [Hardware](https://github.com/nathangeorge1/beetlebot/wiki/Arduino-Hardware))
+* [Jetson TK1](https://github.com/nathangeorge1/beetlebot/wiki/Jetson-TK1)
 
