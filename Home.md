@@ -1,3 +1,6 @@
+### Introduction
+* [Our Platform](https://github.com/nathangeorge1/beetlebot/wiki/Our-Platform)
+* [Possible Solutions](https://github.com/nathangeorge1/beetlebot/wiki/Possible-Solutions)
 ### Resources
 ##### Concepts
 * Neural Networks ([videos](https://www.youtube.com/watch?v=bxe2T-V8XRs&list=PLiaHhY2iBX9hdHaRr6b7XevZtgZRa1PoU), [MQP Report](https://github.com/nathangeorge1/beetlebot/blob/master/resources/Deep%20Q-Learning%20for%20Humanoid%20Walking.pdf))
