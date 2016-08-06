@@ -1,3 +1,14 @@
 * [Home Page](http://aeroquad.com/content.php)
    * [Driver Installation and Flight Software](http://aeroquad.com/downloads.php?do=cat&id=1)
-* [GitHub](https://github.com/AeroQuad/AeroQuad)
+* [Software Location](https://github.com/AeroQuad/AeroQuad)
+* [Cyclone Hardware](http://aeroquad.com/showwiki.php?title=AeroQuad-Cyclone-Frame)
+   * Base
+      * [9" Square Arms](http://www.aeroquadstore.com/9_Square_Tube_Arms_p/frame-001b.htm)
+      * [8x3.8 Propeller](http://www.aeroquadstore.com/APC_8x3_8_Propeller_p/lp08038sf.htm)
+      * [8x3.8 Pusher Propeller](http://www.aeroquadstore.com/APC_8x3_8_Pusher_Propeller_p/lp08038sfp.htm)
+      * Landing Feet
+      * Guards ([video](https://sites.google.com/site/arduinoaeroquad/home), [buy](http://www.homedepot.com/p/Royal-Mouldings-5534-5-32-in-x-1-1-4-in-x-8-ft-PVC-White-Lattice-Moulding-0553408021/100035782?keyword=0-7067352834-7))
+   * Electronics
+      * [Flight Controller Board] (http://aeroquad.com/showwiki.php?title=AeroQuad32-Flight-Control-Board-v2)
+      * IR Transceiver Pair ([guide](https://www.pololu.com/file/0J31/irb02a_guide2.pdf), [buy](https://www.pololu.com/product/702))
+      * [NVIDIA Jetson](https://store.nvidia.com/store?Action=DisplayPage&Env=BASE&Locale=en_US&SiteID=nvidia&id=QuickBuyCartPage)
