@@ -1,6 +1,6 @@
-* [Home Page](http://aeroquad.com/content.php)
-   * [Driver Installation and Flight Software](http://aeroquad.com/downloads.php?do=cat&id=1)
-* [Software Location](https://github.com/AeroQuad/AeroQuad)
+* Software
+   * [Source Code and Setup](http://aeroquad.com/downloads.php?do=cat&id=1)
+   * [Archive](https://github.com/AeroQuad/AeroQuad)
 * [Cyclone Hardware](http://aeroquad.com/showwiki.php?title=AeroQuad-Cyclone-Frame)
    * Base
       * [9" Square Arms](http://www.aeroquadstore.com/9_Square_Tube_Arms_p/frame-001b.htm)
