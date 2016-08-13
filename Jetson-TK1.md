@@ -6,8 +6,17 @@
 * [C++ Hello World](http://elinux.org/Jetson/Hello_World)
 
 ### Communication
-* From Host Computer
+* With Monitor Only
+   * Connect power.
+   * Plug in USB Hub.
+      * Plug in keyboard.
+      * Plug in mouse.
+   * Connect HDMI cable.
+   * Connect Ethernet cable.
+* With Host Computer
+   * Connect power.
    * ssh username@ip
+      * Make sure TK1 is connected to an Ethernet cable.
       * username/password by default is ubuntu/ubuntu
       * To find ip, after initial setup, log into TK1 (instruction in Initial Setup)
 * With Arduino
