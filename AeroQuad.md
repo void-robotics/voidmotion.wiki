@@ -1,6 +1,9 @@
-* Software
-   * [Source Code and Setup](http://aeroquad.com/downloads.php?do=cat&id=1)
+### Software
+   * [Manual](http://aeroquad.com/showwiki.php?title=AeroQuad-Manual)
+      * [Remote Controller](http://aeroquad.com/showwiki.php?title=Using-the-transmitters-sticks-and-switches-to-operate-your-AeroQuad&s=227ec908cc8a1e3e92406a52d4b9dc48)
    * [Archive](https://github.com/AeroQuad/AeroQuad)
+
+### Hardware
 * [Cyclone Hardware](http://aeroquad.com/showwiki.php?title=AeroQuad-Cyclone-Frame)
    * Base
       * [9" Square Arms](http://www.aeroquadstore.com/9_Square_Tube_Arms_p/frame-001b.htm)
