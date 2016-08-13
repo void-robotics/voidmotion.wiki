@@ -6,6 +6,10 @@
 * [C++ Hello World](http://elinux.org/Jetson/Hello_World)
 
 ### Communication
+* From Host Computer
+   * ssh username@ip
+      * username/password by default is ubuntu/ubuntu
+      * To find ip, after initial setup, log into TK1 (instruction in Initial Setup)
 * With Arduino
    * Connect an [RS232 Shield](https://www.sparkfun.com/products/13029) to an Arduino.
    * [Test the connection](https://github.com/cheydrick/Canonical-Arduino-Read/blob/master/canonicalarduinoread.c).
