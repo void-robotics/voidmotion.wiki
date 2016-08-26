@@ -1,6 +1,8 @@
 ### Software
-   * [Manual](http://aeroquad.com/showwiki.php?title=AeroQuad-Manual)
-      * [Remote Controller](http://aeroquad.com/showwiki.php?title=Using-the-transmitters-sticks-and-switches-to-operate-your-AeroQuad&s=227ec908cc8a1e3e92406a52d4b9dc48)
+   * [Home](http://aeroquad.com/content.php)
+      * [Forum](http://aeroquad.com/forum.php)
+      * [Manual](http://aeroquad.com/showwiki.php?title=AeroQuad-Manual)
+         * [Remote Controller](http://aeroquad.com/showwiki.php?title=Using-the-transmitters-sticks-and-switches-to-operate-your-AeroQuad&s=227ec908cc8a1e3e92406a52d4b9dc48)
    * [Configurator](https://github.com/nathangeorge1/beetlebot/wiki/AeroQuad-Configurator)
    * [Archive](https://github.com/AeroQuad/AeroQuad)
 
