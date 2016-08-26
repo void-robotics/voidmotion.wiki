@@ -2,6 +2,7 @@
 1. Download [Flight Software](http://aeroquad.com/downloads.php?do=cat&id=1).
 2. Download [Aeroquad Setup](http://aeroquad.com/downloads.php?do=cat&id=1).
    * Read AeroQuad32_InstallationSetup.
+      * When asked to copy over the binary (.bin), use the [Firmware Builder](http://www.aeroquad.bitnamiapp.com/AQ32/).
 3. Download [Aeroquad Configurator](http://aeroquad.com/downloads.php?do=cat&id=2).
    * On left hand side, click the "Upload AeroQuad Flight Software" button.
    * In the "AeroQuad Flight Software Folder" section, give the path to the Flight Software from part 1.
