@@ -18,3 +18,4 @@
       * [Flight Controller Board] (http://aeroquad.com/showwiki.php?title=AeroQuad32-Flight-Control-Board-v2)
       * IR Transceiver Pair ([guide](https://www.pololu.com/file/0J31/irb02a_guide2.pdf), [buy](https://www.pololu.com/product/702))
       * [NVIDIA Jetson](https://store.nvidia.com/store?Action=DisplayPage&Env=BASE&Locale=en_US&SiteID=nvidia&id=QuickBuyCartPage)
+      * [ESC](http://www.aeroquadstore.com/AeroQuad_ESCs_Electronics_Speed_Controllers_s/30.htm)
