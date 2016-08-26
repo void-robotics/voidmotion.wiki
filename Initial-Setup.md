@@ -7,6 +7,7 @@
    * In the "AeroQuad Flight Software Folder" section, give the path to the Flight Software from part 1.
    * Choose the correct Com Port. Upload.
    * From "Initialize EEPROM," click on all 6 calibration buttons in descending order.
+      * Don't click the "Upload AeroQuad Flight Software" buttons; that's only for Arduino code.
       * During Transmitter Calibration, after clicking "OK", Disconnect and Connect again to Aeroquad to fix wrong PID configuration bug.
 
 ### NVIDIA TK1
