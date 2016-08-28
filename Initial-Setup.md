@@ -1,7 +1,7 @@
 ### Aeroquad
 1. Build Quadcopter.
    * For X configuration (opposing motors have same rotation), make sure 2 motors spin clockwise and 2 spin counterclockwise; change wires connecting ESC and motor, not motor and board (board sends output signals).
-   * After knowing the direction of the microcontroller's sensor (For AQ32, the arrow on it points north), the motors should be attached to the microcontroller's pins in the following order: 1=NE, 2=NW, 3=SE, and 4=SW. You can check by going to the Configurator's Vehicle Status display, tilting the quadcopter, and seeing which values increase. For example, if you tilt the quadcopter to where the front 2 motors are higher than the back 2, then the back 2 motors should have their motor commands increased.
+   * After knowing the direction of the microcontroller's sensor (for AQ32, the arrow on it points north), the motors should be attached to the microcontroller's pins in the following order: 1=NE, 2=NW, 3=SE, and 4=SW. You can check by going to the Configurator's Vehicle Status display, tilting the quadcopter, and seeing which values increase. For example, if you tilt the quadcopter to where the front 2 motors are higher than the back 2, then the back 2 motors should have their motor commands increased.
 2. Download [Flight Software](http://aeroquad.com/downloads.php?do=cat&id=1).
 3. Download [Aeroquad Setup](http://aeroquad.com/downloads.php?do=cat&id=1).
    * Read AeroQuad32_InstallationSetup.
