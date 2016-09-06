@@ -17,3 +17,5 @@
 * Q Learning ([tutorial](http://mnemstudio.org/path-finding-q-learning-tutorial.htm), [MQP Report](https://github.com/nathangeorge1/beetlebot/blob/master/resources/Deep%20Q-Learning%20for%20Humanoid%20Walking.pdf))
 * Quadcopter ([How It Flies](https://www.youtube.com/watch?v=DNc8o9CZLHU))
 
+#### Other
+* [Dictionary](https://github.com/nathangeorge1/beetlebot/wiki/Dictionary)
