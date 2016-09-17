@@ -17,6 +17,7 @@
 ### NVIDIA TK1
 1. Follow [Jetson TK1](https://github.com/nathangeorge1/beetlebot/wiki/Jetson-TK1) > Communication > With Monitor Only.
 2. Once, the screen pops up, open "Files" on the sidebar and follow instructions at "NVIDIA-INSTALL/README.txt."
+   * NEVER UPGRADE THE UBUNTU VERSION!
 3. Install Theano.
    * install pip
       * wget -P Downloads/ https://svn.apache.org/repos/asf/oodt/tools/oodtsite.publisher/trunk/distribute_setup.py
@@ -24,12 +25,4 @@
       * sudo easy_install pip
    * sudo apt-get install python-numpy python-dev python-nose g++ libblas-dev git
    * pip install --upgrade --no-deps git+git://github.com/Theano/Theano.git --user
-4. Install CUDA.
-   * wget http://developer.download.nvidia.com/compute/cuda/repos/ubuntu1404/armhf/cuda-repo-ubuntu1404_6.5-14_armhf.deb
-   * sudo dpkg -i cuda-repo-ubuntu1404_6.5-14_armhf.deb
-   * sudo apt-get update
-   * sudo apt-get upgrade -y
-   * sudo apt-get install -y opencl-headers build-essential protobuf-compiler libprotoc-dev libboost-all-dev libleveldb-dev hdf5-tools libhdf5-serial-dev libopencv-core-dev  libopencv-highgui-dev libsnappy-dev libsnappy1 libatlas-base-dev cmake libstdc++6-4.8-dbg libgoogle-glog0 libgoogle-glog-dev libgflags-dev liblmdb-dev git python-pip gfortran
-   * sudo apt-get install -y cuda
-   * verify with "nvidia-smi"
-   * make sure devices are present with "lsmod | grep -i nvidia"
+4. Install [CUDA](http://elinux.org/Jetson/Installing_CUDA).
