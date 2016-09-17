@@ -32,3 +32,4 @@
    * sudo apt-get install -y opencl-headers build-essential protobuf-compiler libprotoc-dev libboost-all-dev libleveldb-dev hdf5-tools libhdf5-serial-dev libopencv-core-dev  libopencv-highgui-dev libsnappy-dev libsnappy1 libatlas-base-dev cmake libstdc++6-4.8-dbg libgoogle-glog0 libgoogle-glog-dev libgflags-dev liblmdb-dev git python-pip gfortran
    * sudo apt-get install -y cuda
    * verify with "nvidia-smi"
+   * make sure devices are present with "lsmod | grep -i nvidia"
