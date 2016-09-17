@@ -1,5 +1,5 @@
 ### Hardware
-* [Details and Diagram](http://elinux.org/Jetson_TK1)
+* [Diagram](http://elinux.org/Jetson_TK1)
 * [Documentation](http://developer.download.nvidia.com/embedded/jetson/TK1/2014-03-24/JetsonTK1_ModuleSpecification_PM375_V1.01.pdf)
 
 ### Software
@@ -25,3 +25,8 @@
       * [Serial UART Tutorial](http://elinux.org/Jetson/Tutorials/Communicate_To_Arduino)
       * [Code Walkthrough](https://chrisheydrick.com/2012/06/24/how-to-read-serial-data-from-an-arduino-in-linux-with-c-part-4/)
       * [Arduino Serial Communication Explanation](https://www.arduino.cc/en/reference/serial)
+
+### Debugging
+* Black Screen
+   * Open a computer or virtual machine with Ubuntu 14.04 (default OS of Jetson TK1).
+   * Follow these [instructions](https://devtalk.nvidia.com/default/topic/804600/?comment=4425660).
