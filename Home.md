@@ -1,8 +1,6 @@
 ## Introduction
 * [Our Platform](https://github.com/nathangeorge1/beetlebot/wiki/Our-Platform)
 * [Possible Solutions](https://github.com/nathangeorge1/beetlebot/wiki/Possible-Solutions)
-
-## Quick Guides
 * [Initial Setup](https://github.com/nathangeorge1/beetlebot/wiki/Initial-Setup)
 
 ## Resources
