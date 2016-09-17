@@ -25,4 +25,10 @@
    * sudo apt-get install python-numpy python-dev python-nose g++ libblas-dev git
    * pip install --upgrade --no-deps git+git://github.com/Theano/Theano.git --user
 4. Install CUDA.
-   * 
+   * wget http://developer.download.nvidia.com/compute/cuda/repos/ubuntu1404/armhf/cuda-repo-ubuntu1404_6.5-14_armhf.deb
+   * sudo dpkg -i cuda-repo-ubuntu1404_6.5-14_armhf.deb
+   * sudo apt-get update
+   * sudo apt-get upgrade -y
+   * sudo apt-get install -y opencl-headers build-essential protobuf-compiler libprotoc-dev libboost-all-dev libleveldb-dev hdf5-tools libhdf5-serial-dev libopencv-core-dev  libopencv-highgui-dev libsnappy-dev libsnappy1 libatlas-base-dev cmake libstdc++6-4.8-dbg libgoogle-glog0 libgoogle-glog-dev libgflags-dev liblmdb-dev git python-pip gfortran
+   * sudo apt-get install -y cuda
+   * verify with "nvidia-smi"
