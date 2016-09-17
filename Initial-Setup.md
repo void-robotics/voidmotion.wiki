@@ -25,4 +25,6 @@
       * sudo easy_install pip
    * sudo apt-get install python-numpy python-dev python-nose g++ libblas-dev git
    * pip install --upgrade --no-deps git+git://github.com/Theano/Theano.git --user
-4. Install [CUDA](http://elinux.org/Jetson/Installing_CUDA).
+4. Install [CUDA](https://gist.github.com/jetsonhacks/6da905e0675dcb5cba6f).
+   * NOTE: using another CUDA installation method might corrupt the TK1
+   * Verify with "nvcc -V".
