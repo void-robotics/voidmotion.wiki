@@ -17,3 +17,12 @@
 ### NVIDIA TK1
 1. Follow [Jetson TK1](https://github.com/nathangeorge1/beetlebot/wiki/Jetson-TK1) > Communication > With Monitor Only.
 2. Once, the screen pops up, open "Files" on the sidebar and follow instructions at "NVIDIA-INSTALL/README.txt."
+3. Install Theano.
+   * install pip
+      * wget -P Downloads/ https://svn.apache.org/repos/asf/oodt/tools/oodtsite.publisher/trunk/distribute_setup.py
+      * sudo python Downloads/distribute_setup.py
+      * sudo easy_install pip
+   * sudo apt-get install python-numpy python-dev python-nose g++ libblas-dev git
+   * pip install --upgrade --no-deps git+git://github.com/Theano/Theano.git --user
+4. Install CUDA.
+   * 
