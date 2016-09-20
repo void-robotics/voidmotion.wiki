@@ -18,13 +18,37 @@
 1. Follow [Jetson TK1](https://github.com/nathangeorge1/beetlebot/wiki/Jetson-TK1) > Communication > With Monitor Only.
 2. Once, the screen pops up, open "Files" on the sidebar and follow instructions at "NVIDIA-INSTALL/README.txt."
    * NEVER UPGRADE THE UBUNTU VERSION!
-3. Install Theano.
+3. Install [Theano](http://deeplearning.net/software/theano/install.html).
    * install pip
       * wget -P Downloads/ https://svn.apache.org/repos/asf/oodt/tools/oodtsite.publisher/trunk/distribute_setup.py
       * sudo python Downloads/distribute_setup.py
       * sudo easy_install pip
    * sudo apt-get install python-numpy python-dev python-nose g++ libblas-dev git
    * pip install --upgrade --no-deps git+git://github.com/Theano/Theano.git --user
+   * sudo apt-get build-dep python-scipy
+   * sudo pip install scipy --upgrade
+   * sudo pip install --upgrade theano
+      * use pip install Theano --user if you don't have sudo access
+   * test with "nosetests theano"
+   * theano-cache clear
 4. Install [CUDA](https://gist.github.com/jetsonhacks/6da905e0675dcb5cba6f).
    * NOTE: using another CUDA installation method might corrupt the TK1
    * Verify with "nvcc -V".
+5. Build Workspace.
+   * Install ROS on Ubuntu: http://wiki.ros.org/kinetic/Installation/Ubuntu
+   * Create a Catkin Workspace
+      * cd catkin_ws/src
+      * catkin_init_workspace
+      * cd catkin_ws
+      * catkin_make
+      * [open new tab (to source variables)]
+      * [add "source catkin_ws/devel/setup.bash" to .bashrc (in home directory)]
+   * Cloning Beetlebot
+      * cd catkin_ws/src
+      * git clone https://github.com/nathangeorge1/beetlebot.git
+      * add "source ~/Documents/catkin_ws/src/beetlebot/devel/setup.bash" to .bashrc
+      * add "alias bbmake='/home/nathangeorge1/Documents/catkin_ws/src/beetlebot/bbmake.sh'" to .bashrc
+      * [open new tab (to source variables)]
+      * bbmake "q_learning"
+      * bbmake "util"
+      * bbmake (from now on, you only need to use "bbmake")
