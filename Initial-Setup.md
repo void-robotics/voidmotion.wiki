@@ -16,9 +16,11 @@
 
 ### NVIDIA TK1
 1. Follow [Jetson TK1](https://github.com/nathangeorge1/beetlebot/wiki/Jetson-TK1) > Communication > With Monitor Only.
-2. Once, the screen pops up, open "Files" on the sidebar and follow instructions at "NVIDIA-INSTALL/README.txt."
+2. On a host Linux 14.04 x64 bit computer (or VM), download [Jetpack](https://developer.nvidia.com/embedded/jetpack).
+3. [Install Jetpack](http://docs.nvidia.com/jetpack-l4t/2_3/index.html#developertools/mobile/jetpack/l4t/2.3/jetpack_l4t_install.htm).
+   * Also install CUDA.
    * NEVER UPGRADE THE UBUNTU VERSION!
-3. Install [Theano](http://deeplearning.net/software/theano/install.html).
+4. Install [Theano](http://deeplearning.net/software/theano/install.html).
    * install pip
       * wget -P Downloads/ https://svn.apache.org/repos/asf/oodt/tools/oodtsite.publisher/trunk/distribute_setup.py
       * sudo python Downloads/distribute_setup.py
@@ -29,13 +31,12 @@
    * sudo pip install scipy --upgrade
    * sudo pip install --upgrade theano
       * use pip install Theano --user if you don't have sudo access
-   * test with "nosetests theano"
-   * theano-cache clear
-4. Install [CUDA](https://gist.github.com/jetsonhacks/6da905e0675dcb5cba6f).
-   * NOTE: using another CUDA installation method might corrupt the TK1
-   * Verify with "nvcc -V".
 5. Build Workspace.
-   * Install ROS on Ubuntu: http://wiki.ros.org/kinetic/Installation/Ubuntu
+   * Install ROS on Ubuntu
+      * [on Host](http://wiki.ros.org/kinetic/Installation/Ubuntu)
+      * on Jetson TK1
+         * git clone https://github.com/jetsonhacks/installROS.git
+         * ./installROS/installROS.sh
    * Create a Catkin Workspace
       * cd catkin_ws/src
       * catkin_init_workspace
@@ -47,7 +48,7 @@
       * cd catkin_ws/src
       * git clone https://github.com/nathangeorge1/beetlebot.git
       * add "source ~/Documents/catkin_ws/src/beetlebot/devel/setup.bash" to .bashrc
-      * add "alias bbmake='/home/nathangeorge1/Documents/catkin_ws/src/beetlebot/bbmake.sh'" to .bashrc
+      * add "alias bbmake='/home/[your username]/Documents/catkin_ws/src/beetlebot/bbmake.sh'" to .bashrc
       * [open new tab (to source variables)]
       * bbmake "q_learning"
       * bbmake "util"
