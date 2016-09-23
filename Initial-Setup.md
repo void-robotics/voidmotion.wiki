@@ -17,10 +17,10 @@
 ### NVIDIA TK1
 1. Follow [Jetson TK1](https://github.com/nathangeorge1/beetlebot/wiki/Jetson-TK1) > Communication > With Monitor Only.
 2. On a host Linux 14.04 x64 bit computer (or VM), download [Jetpack](https://developer.nvidia.com/embedded/jetpack).
-3. [Install Jetpack](http://docs.nvidia.com/jetpack-l4t/2_3/index.html#developertools/mobile/jetpack/l4t/2.3/jetpack_l4t_install.htm).
-   * Also install CUDA.
+3. On the host, [install Jetpack](http://docs.nvidia.com/jetpack-l4t/2_3/index.html#developertools/mobile/jetpack/l4t/2.3/jetpack_l4t_install.htm).
+   * Using a cable, the installation flashes the TK1 (also installs CUDA).
    * NEVER UPGRADE THE UBUNTU VERSION!
-4. Install [Theano](http://deeplearning.net/software/theano/install.html).
+4. On the TK1, Install [Theano](http://deeplearning.net/software/theano/install.html).
    * install pip
       * wget -P Downloads/ https://svn.apache.org/repos/asf/oodt/tools/oodtsite.publisher/trunk/distribute_setup.py
       * sudo python Downloads/distribute_setup.py
