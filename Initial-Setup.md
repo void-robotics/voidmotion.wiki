@@ -31,6 +31,8 @@
    * sudo pip install scipy --upgrade
    * sudo pip install --upgrade theano
       * use pip install Theano --user if you don't have sudo access
+   * [Configure Theano](http://deeplearning.net/software/theano/library/config.html) by adding "export THEANO_FLAGS=mode=FAST_RUN,device=gpu,floatX=float32" to your .bashrc.
+   * [Test Theano](http://deeplearning.net/software/theano/tutorial/using_gpu.html)
 5. Build Workspace.
    * Install ROS on Ubuntu
       * [on Host](http://wiki.ros.org/kinetic/Installation/Ubuntu)
