@@ -1,6 +1,3 @@
-### Guides
-   * [How to Charge Battery](https://github.com/nathangeorge1/beetlebot/wiki/How-to-Charge-Battery)
-
 ### Software Resources
    * [Home](http://aeroquad.com/content.php)
       * [Forum](http://aeroquad.com/forum.php)
@@ -10,7 +7,8 @@
    * [Archive](https://github.com/AeroQuad/AeroQuad)
 
 ### Hardware Resources
-* [Cyclone Hardware](http://aeroquad.com/showwiki.php?title=AeroQuad-Cyclone-Frame)
+* [How to Charge Battery](https://github.com/nathangeorge1/beetlebot/wiki/How-to-Charge-Battery)
+* Hardware for [Cyclone Hardware](http://aeroquad.com/showwiki.php?title=AeroQuad-Cyclone-Frame)
    * Base
       * [9" Square Arms](http://www.aeroquadstore.com/9_Square_Tube_Arms_p/frame-001b.htm)
       * [8x3.8 Propeller](http://www.aeroquadstore.com/APC_8x3_8_Propeller_p/lp08038sf.htm)
