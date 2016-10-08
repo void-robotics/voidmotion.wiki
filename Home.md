@@ -3,6 +3,9 @@
 * [Possible Solutions](https://github.com/nathangeorge1/beetlebot/wiki/Possible-Solutions)
 * [Initial Setup](https://github.com/nathangeorge1/beetlebot/wiki/Initial-Setup)
 
+## Main Guides
+* [How to Fly](https://github.com/nathangeorge1/beetlebot/wiki/How-to-Fly)
+
 ## Resources
 
 #### Platforms
