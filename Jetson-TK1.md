@@ -2,9 +2,6 @@
 * [Diagram](http://elinux.org/Jetson_TK1)
 * [Documentation](http://developer.download.nvidia.com/embedded/jetson/TK1/2014-03-24/JetsonTK1_ModuleSpecification_PM375_V1.01.pdf)
 
-### Software
-* [C++ Hello World](http://elinux.org/Jetson/Hello_World)
-
 ### Communication
 * With Monitor Only
    * Connect power.
