@@ -2,17 +2,16 @@
 1. Build Quadcopter.
    * For X configuration (opposing motors have same rotation), make sure 2 motors spin clockwise and 2 spin counterclockwise; change wires connecting ESC and motor, not motor and board (board sends output signals).
    * After knowing the direction of the microcontroller's sensor (for AQ32, the arrow on it points north), the motors should be attached to the microcontroller's pins in the following order: 1=NE, 2=NW, 3=SE, and 4=SW. You can check by going to the Configurator's Vehicle Status display, tilting the quadcopter, and seeing which values increase. For example, if you tilt the quadcopter to where the front 2 motors are higher than the back 2, then the back 2 motors should have their motor commands increased.
-2. Download [Flight Software](http://aeroquad.com/downloads.php?do=cat&id=1).
-3. Download [Aeroquad Setup](http://aeroquad.com/downloads.php?do=cat&id=1).
-   * Read AeroQuad32_InstallationSetup.
-      * When asked to copy over the binary (.bin), use the [Firmware Builder](http://www.aeroquad.bitnamiapp.com/AQ32/).
-4. Download [Aeroquad Configurator](http://aeroquad.com/downloads.php?do=cat&id=2).
-   * On left hand side, click the "Upload AeroQuad Flight Software" button.
-   * In the "AeroQuad Flight Software Folder" section, give the path to the Flight Software from part 1.
-   * Choose the correct Com Port. Upload.
-   * From "Initialize EEPROM," click on all 6 calibration buttons in descending order.
-      * Don't click the "Upload AeroQuad Flight Software" buttons; that's only for Arduino code.
-      * During Transmitter Calibration, after clicking "OK", Disconnect and Connect again to Aeroquad to fix wrong PID configuration bug.
+2. Setup for Remote Control or User Code
+   * Download [Flight Software](http://aeroquad.com/downloads.php?do=cat&id=1).
+   * Download [Aeroquad Setup](http://aeroquad.com/downloads.php?do=cat&id=1).
+   * Follow AeroQuad32_InstallationSetup instructions.
+      * Create Binary: Method 1
+         * When downloading "CodeSourcery ARM EABI Lite," right click on executable > Compatibility > check "Run this program in compatibility mode for:".
+         * Refer to this [video](https://www.youtube.com/watch?v=9T056RMG7WE) for configuring "UserConfiguration.h."         
+      * Create Binary: Method 2
+         * When asked to copy over the binary (.bin), use the [Firmware Builder](http://www.aeroquad.bitnamiapp.com/AQ32/).
+   * Download [Aeroquad Configurator](http://aeroquad.com/downloads.php?do=cat&id=2).
 
 ### NVIDIA TK1
 1. Follow [Jetson TK1](https://github.com/nathangeorge1/beetlebot/wiki/Jetson-TK1) > Communication > With Monitor Only.
