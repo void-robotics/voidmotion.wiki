@@ -16,7 +16,7 @@
 * Using Autonomous Arduino Code
    * Disconnect from Configurator.
    * Make changes at AeroQuad _AeroQuadRootDir_/AeroQuad/AeroQuad.ino in the loop().
-   * Run "beetlebot/awmake1.bat" from "C:\MinGW\msys\1.0\msys.bat".
+   * Run "beetlebot/aqmake1.bat" from "C:\MinGW\msys\1.0\msys.bat".
    * Run "beetlebot/aqmake2 - Shortcut.bat".
       * If getting error about illegal device name, press the reset button on the AQ32.
    * Run "beetlebot/aqmake3 - Shortcut.bat".
