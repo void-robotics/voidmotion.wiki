@@ -1,4 +1,4 @@
-* Do [Initial Setup](https://github.com/nathangeorge1/beetlebot/wiki/Initial-Setup) once.
+* Do [Initial Setup > Aeroquad](https://github.com/nathangeorge1/beetlebot/wiki/Initial-Setup) once.
 * Upload Binary File and Calibrate
    * Make sure the right Com Port is selected in the bottom.
    * Plug in the AQ32; and in the bottom-right hand side, click "Connect."
@@ -16,6 +16,7 @@
 * Using Autonomous Arduino Code
    * Make changes at AeroQuad _AeroQuadRootDir_/AeroQuad/AeroQuad.ino in the loop().
    * [Rebuild](http://aeroquad.com/showwiki.php?title=AQ32:Commandline-compilation-and-manual-uploading-for-advanced-users&s=227ec908cc8a1e3e92406a52d4b9dc48) at _AeroQuadRootDir_ using "make -C BuildAQ32" from terminal at "C:\MinGW\msys\1.0\msys.bat."
+      * Do this one time beforehand: "make -C Libmaple/libmaple library"
    * Copy binary file from AeroQuad/BuildAQ32/objSTM32/AeroQuad32/AeroQuadMain.bin to AeroQuad32Setup_v1.1\AeroQuad32Setup\02_FlashBinaries.
    * Re-flash AQ32.
       * Within AeroQuad32Setup_v1.1/AeroQuad32Setup
