@@ -5,7 +5,7 @@
 2. Setup for Remote Control or User Code
    * On a Windows machine, download MinGW MSYS: http://www.mingw.org/wiki/MSYS.
    * Clone Beetlebot to "C:\MinGW\msys\1.0\home\"_UserName_". 
-   * Download [Aeroquad Setup](http://aeroquad.com/downloads.php?do=cat&id=1). Follow AeroQuad32_InstallationSetup instructions.
+   * Follow AeroQuad32_InstallationSetup instructions at "beetlebot/src/controller/AeroQuad/AeroQuad32Setup".
       * Create Binary: [Method 1](http://aeroquad.com/showwiki.php?title=AQ32:Commandline-compilation-and-manual-uploading-for-advanced-users&s=227ec908cc8a1e3e92406a52d4b9dc48) (for user code and remote controller)
          * When downloading "CodeSourcery ARM EABI Lite," right click on executable > Compatibility > check "Run this program in compatibility mode for:".
          * Refer to this [video](https://www.youtube.com/watch?v=9T056RMG7WE) for configuring "UserConfiguration.h."         
