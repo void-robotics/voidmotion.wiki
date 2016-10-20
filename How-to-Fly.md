@@ -18,8 +18,8 @@
    * [Rebuild](http://aeroquad.com/showwiki.php?title=AQ32:Commandline-compilation-and-manual-uploading-for-advanced-users&s=227ec908cc8a1e3e92406a52d4b9dc48) at _AeroQuadRootDir_ using "make -C BuildAQ32" from terminal at "C:\MinGW\msys\1.0\msys.bat."
    * Copy binary file from AeroQuad/BuildAQ32/objSTM32/AeroQuad32/AeroQuadMain.bin to AeroQuad32Setup_v1.1\AeroQuad32Setup\02_FlashBinaries.
    * Re-flash AQ32.
-      * Within AeroQuad32Setup_v1.1/AeroQuad32Setup
-         * run "reset.bat".
-         * run ".\FlashDFUSeF4.bat AeroQuadMain.bin
-         * press RESET button on AQ32.
+      * Within AeroQuad32Setup_v1.1/AeroQuad32Setup, run the following as Administrator
+         * "reset.bat".
+         * ".\FlashDFUSeF4.bat AeroQuadMain.bin"
+      * press RESET button on AQ32.
    * Upload Binary File and Calibrate (see above)
