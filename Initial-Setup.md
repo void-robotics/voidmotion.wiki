@@ -51,6 +51,6 @@
       * add "source ~/Documents/catkin_ws/src/beetlebot/devel/setup.bash" to .bashrc
       * add "alias bbmake='/home/[your username]/Documents/catkin_ws/src/beetlebot/bbmake.sh'" to .bashrc
       * [open new tab (to source variables)]
-      * bbmake "q_learning"
       * bbmake "util"
+      * bbmake "q_learning"
       * bbmake (from now on, you only need to use "bbmake")
