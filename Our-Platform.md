@@ -9,3 +9,6 @@
 * Manipulation
    * Path Planning
       * Less Coding Time: no manipulation code
+
+### Flowchart
+![](https://github.com/nathangeorge1/beetlebot/blob/master/resources/Beetlebot%20Overall%20Plan.png)
