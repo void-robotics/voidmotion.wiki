@@ -2,9 +2,13 @@
 * Upload Binary File and Calibrate
    * Make sure the right Com Port is selected in the bottom.
    * Plug in the AQ32; and in the bottom-right hand side, click "Connect."
+   * Only need to do these steps if the hardware (components, orientation) changes.
+      * From "Initialize EEPROM," click on all 6 calibration buttons in descending order, except for "Magnetometer Calibration."
+      * During Transmitter Calibration, after clicking "OK", Disconnect and Connect again to Aeroquad to fix wrong PID configuration bug.
    * Above that, click "Upload to AeroQuad."
-   * From "Initialize EEPROM," click on all 6 calibration buttons in descending order, except for "Magnetometer Calibration."
-   * During Transmitter Calibration, after clicking "OK", Disconnect and Connect again to Aeroquad to fix wrong PID configuration bug.
+   * Adjust knobs (one below each joystick) if still tilting after PID configuration.
+      * Left Knob: left (highers motors 1,3) and right (highers motors 2,4)
+      * Right Knob: left (highers motors 2,4) and right (highers motors 1,4) 
 * Using Remote Controller
    * [How to Turn On](http://aeroquad.com/showwiki.php?title=Using-the-transmitters-sticks-and-switches-to-operate-your-AeroQuad&s=227ec908cc8a1e3e92406a52d4b9dc48)
    * General Information
