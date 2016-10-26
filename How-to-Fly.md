@@ -8,7 +8,7 @@
    * Above that, click "Upload to AeroQuad."
    * Adjust knobs (one below each joystick) if still tilting after PID configuration.
       * Left Knob: left (highers motors 1,3) and right (highers motors 2,4)
-      * Right Knob: left (highers motors 2,4) and right (highers motors 1,4) 
+      * Right Knob: left (highers motors 2,3) and right (highers motors 1,4) 
 * Using Remote Controller
    * [How to Turn On](http://aeroquad.com/showwiki.php?title=Using-the-transmitters-sticks-and-switches-to-operate-your-AeroQuad&s=227ec908cc8a1e3e92406a52d4b9dc48)
    * General Information
