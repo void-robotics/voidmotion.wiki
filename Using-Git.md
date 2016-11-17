@@ -2,7 +2,7 @@
 * Make Branch
    * git checkout -b _branchName_
       * makes a branch (a copy of the online repository), moves all uncommitted code to it, and switches what branch you are working on
-* Commit Changes
+* Commit and Push Changes
    * make sure you are on your branch, not master, by running "git status"
    * git add -A
       * adds all changes into the staging area (area before committing)
@@ -14,3 +14,9 @@
    * git push origin _branchName_
       * pushes your branch to remote 
       * do not run "git push"; without the branch name, you might accidentally push to master
+* Open a Pull Request (PR)
+   * Go to https://github.com/nathangeorge1/beetlebot/pulls.
+   * Open a "New pull request".
+   * Click your branch (it should say that it was updated a few minutes ago).
+   * Create new pull request.
+   * The main repository collaborator will get an email; and he will add your changes to the repository. 
