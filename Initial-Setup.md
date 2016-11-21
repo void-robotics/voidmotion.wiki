@@ -47,13 +47,13 @@
       * catkin_init_workspace
       * cd catkin_ws
       * catkin_make
+      * [add "source ~/catkin_ws/devel/setup.bash" to .bashrc (in home directory)]
       * [open new tab (to source variables)]
-      * [add "source catkin_ws/devel/setup.bash" to .bashrc (in home directory)]
    * Cloning Beetlebot
       * cd catkin_ws/src
       * git clone https://github.com/nathangeorge1/beetlebot.git
-      * add "source ~/Documents/catkin_ws/src/beetlebot/devel/setup.bash" to .bashrc
-      * add "alias bbmake='/home/[your username]/Documents/catkin_ws/src/beetlebot/bbmake.sh'" to .bashrc
+      * add "alias bbmake='/home/[your username]/catkin_ws/src/beetlebot/bbmake.sh'" to .bashrc
       * [open new tab (to source variables)]
       * bbmake init (from now on, you only need to use "bbmake")
          * if you need to clean, use "bbmake clean"
+      * add "source ~/catkin_ws/src/beetlebot/devel/setup.bash" to .bashrc
