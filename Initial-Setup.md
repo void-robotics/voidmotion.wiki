@@ -20,6 +20,7 @@
 3. On the host, [install Jetpack](http://docs.nvidia.com/jetpack-l4t/2_3/index.html#developertools/mobile/jetpack/l4t/2.3/jetpack_l4t_install.htm).
    * Using a cable, the installation flashes the TK1 (also installs CUDA).
    * NEVER UPGRADE THE UBUNTU VERSION!
+   * When manually inputting the IP, use "hostname -I" to find it.
 4. On the TK1, Install [Theano](http://deeplearning.net/software/theano/install.html).
    * install pip
       * wget -P Downloads/ https://svn.apache.org/repos/asf/oodt/tools/oodtsite.publisher/trunk/distribute_setup.py
