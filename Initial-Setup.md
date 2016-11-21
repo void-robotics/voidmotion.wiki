@@ -21,7 +21,8 @@
    * Using a cable, the installation flashes the TK1 (also installs CUDA).
    * NEVER UPGRADE THE UBUNTU VERSION!
    * When manually inputting the IP, use "hostname -I" to find it.
-4. On the TK1, Install [Theano](http://deeplearning.net/software/theano/install.html).
+4. On the TK1, intall the [Grinch Kernel](http://www.jetsonhacks.com/2015/05/26/install-grinch-kernel-for-l4t-21-3-on-nvidia-jetson-tk1/) (to communicate with USB peripherals).
+5. On the TK1, install [Theano](http://deeplearning.net/software/theano/install.html).
    * install pip
       * wget -P Downloads/ https://svn.apache.org/repos/asf/oodt/tools/oodtsite.publisher/trunk/distribute_setup.py
       * sudo python Downloads/distribute_setup.py
@@ -34,7 +35,7 @@
       * use pip install Theano --user if you don't have sudo access
    * [Configure Theano](http://deeplearning.net/software/theano/library/config.html) by adding "export THEANO_FLAGS=mode=FAST_RUN,device=gpu,floatX=float32" to your .bashrc.
    * [Test Theano](http://deeplearning.net/software/theano/tutorial/using_gpu.html)
-5. Build Workspace.
+6. Build Workspace.
    * Install ROS on Ubuntu
       * [on Host](http://wiki.ros.org/kinetic/Installation/Ubuntu)
       * on Jetson TK1
