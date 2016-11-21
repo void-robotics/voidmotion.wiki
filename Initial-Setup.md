@@ -9,6 +9,7 @@
    * Follow AeroQuad32_InstallationSetup instructions at "beetlebot/src/controller/AeroQuad/AeroQuad32Setup".
       * Create Binary: [Method 1](http://aeroquad.com/showwiki.php?title=AQ32:Commandline-compilation-and-manual-uploading-for-advanced-users&s=227ec908cc8a1e3e92406a52d4b9dc48) (for user code and remote controller)
          * When downloading "CodeSourcery ARM EABI Lite," right click on executable > Compatibility > check "Run this program in compatibility mode for:".
+         * If msys download doesn't work, try this [executable](http://genome.sph.umich.edu/wiki/Installing_MinGW_%26_MSYS_on_Windows#Installing_MinGW.2FMSYS) instead.
          * Refer to this [video](https://www.youtube.com/watch?v=9T056RMG7WE) for configuring "UserConfiguration.h."         
       * Create Binary: Method 2 (for remote controller)
          * When asked to copy over the binary (.bin), use the [Firmware Builder](http://www.aeroquad.bitnamiapp.com/AQ32/).
