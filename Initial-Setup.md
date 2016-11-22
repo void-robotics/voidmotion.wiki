@@ -4,16 +4,26 @@
    * After knowing the direction of the microcontroller's sensor (for AQ32, the "X arrow" on it points north), the motors should be attached to the microcontroller's pins in the following order: 1=NE, 2=NW, 3=SE, and 4=SW. You can check by going to the Configurator's Vehicle Status display, tilting the quadcopter, and seeing which values increase. For example, if you tilt the quadcopter to where the front 2 motors are higher than the back 2, then the back 2 motors should have their motor commands increased.
    * The pusher propellers (MRP) should be attached to motors 2 and 4, while the regular propellers (MR) should be attached to motors 1 and 3. (Reversing them will cancel the upward torque and nothing will happen.)
 2. Setup for Remote Control or User Code
-   * On a Windows machine, download MinGW MSYS: http://www.mingw.org/wiki/MSYS.
-   * Clone Beetlebot to "C:\MinGW\msys\1.0\home\"_UserName_". 
-   * Follow AeroQuad32_InstallationSetup instructions at "beetlebot/src/controller/AeroQuad/AeroQuad32Setup".
-      * Create Binary: [Method 1](http://aeroquad.com/showwiki.php?title=AQ32:Commandline-compilation-and-manual-uploading-for-advanced-users&s=227ec908cc8a1e3e92406a52d4b9dc48) (for user code and remote controller)
-         * When downloading "CodeSourcery ARM EABI Lite," right click on executable > Compatibility > check "Run this program in compatibility mode for:".
-         * If msys download doesn't work, try this [executable](http://genome.sph.umich.edu/wiki/Installing_MinGW_%26_MSYS_on_Windows#Installing_MinGW.2FMSYS) instead.
-         * Refer to this [video](https://www.youtube.com/watch?v=9T056RMG7WE) for configuring "UserConfiguration.h."         
-      * Create Binary: Method 2 (for remote controller)
-         * When asked to copy over the binary (.bin), use the [Firmware Builder](http://www.aeroquad.bitnamiapp.com/AQ32/).
-   * Download [Aeroquad Configurator](http://aeroquad.com/downloads.php?do=cat&id=2).
+   * Mega
+      * run "sudo apt-get install ros-indigo-rosserial-arduino"
+         * if needed, replace _indigo_ with the version you use
+      * run "sudo apt-get install ros-indigo-rosserial"
+      * Download the Linux Arm version. (It can be put anywhere, but we put it in the home directory.)
+      * Unzip it, and run install.sh.
+      * cd ~/arduino-1.6.13/libraries
+      * rosrun rosserial_arduino make_libraries.py .
+      * Test it out by clicking on the Arduino button on your desktop, opening the Blink example at File > Examples > 01.Basics > Blink, and uploading it to your arduino. If the orange light on it blinks, then the connection is established.
+   * AQ32
+      * On a Windows machine, download MinGW MSYS: http://www.mingw.org/wiki/MSYS.
+      * Clone Beetlebot to "C:\MinGW\msys\1.0\home\"_UserName_". 
+      * Follow AeroQuad32_InstallationSetup instructions at "beetlebot/src/controller/AeroQuad/AeroQuad32Setup".
+         * Create Binary: [Method 1](http://aeroquad.com/showwiki.php?title=AQ32:Commandline-compilation-and-manual-uploading-for-advanced-users&s=227ec908cc8a1e3e92406a52d4b9dc48) (for user code and remote controller)
+            * When downloading "CodeSourcery ARM EABI Lite," right click on executable > Compatibility > check "Run this program in compatibility mode for:".
+            * If msys download doesn't work, try this [executable](http://genome.sph.umich.edu/wiki/Installing_MinGW_%26_MSYS_on_Windows#Installing_MinGW.2FMSYS) instead.
+            * Refer to this [video](https://www.youtube.com/watch?v=9T056RMG7WE) for configuring "UserConfiguration.h."         
+         * Create Binary: Method 2 (for remote controller)
+            * When asked to copy over the binary (.bin), use the [Firmware Builder](http://www.aeroquad.bitnamiapp.com/AQ32/).
+      * Download [Aeroquad Configurator](http://aeroquad.com/downloads.php?do=cat&id=2).
 
 ### NVIDIA TK1
 1. Follow [Jetson TK1](https://github.com/nathangeorge1/beetlebot/wiki/Jetson-TK1) > Communication > With Monitor Only.
