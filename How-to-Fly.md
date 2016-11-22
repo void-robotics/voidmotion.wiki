@@ -18,11 +18,17 @@
          * Transmitter Data: graphs continuous transmitter Data
          * Motor Commands: to test motors
 * Using Autonomous Arduino Code
-   * Disconnect from Configurator.
-   * Make changes at AeroQuad _AeroQuadRootDir_/AeroQuad/AeroQuad.ino in the loop().
-   * Run "beetlebot/aqmake1.bat" from "C:\MinGW\msys\1.0\msys.bat".
-   * Run "beetlebot/aqmake2 - Shortcut.bat".
-      * If getting error about illegal device name, press the reset button on the AQ32.
-   * Run "beetlebot/aqmake3 - Shortcut.bat".
-   * press RESET button on AQ32.
+   * Mega
+      * Upload via Arduino IDE.
+         * making a [rosserial_arduino](http://wiki.ros.org/rosserial_arduino/Tutorials/CMake) package does not work
+      * Run "rosrun rosserial_python serial_node.py _port_
+         * find _port_ in the Arduino IDE > Tools > Port and choosing the one next to your board
+   * AQ32
+      * Disconnect from Configurator.
+      * Make changes at AeroQuad _AeroQuadRootDir_/AeroQuad/AeroQuad.ino in the loop().
+      * Run "beetlebot/aqmake1.bat" from "C:\MinGW\msys\1.0\msys.bat".
+      * Run "beetlebot/aqmake2 - Shortcut.bat".
+         * If getting error about illegal device name, press the reset button on the AQ32.
+      * Run "beetlebot/aqmake3 - Shortcut.bat".
+      * press RESET button on AQ32.
    * Upload Binary File and Calibrate (see above)
