@@ -19,6 +19,8 @@
          * Motor Commands: to test motors
 * Using Autonomous Arduino Code
    * Mega
+      * Add all changes within "AeroQuad-master" to appropriate locations within "~/arduino1.6.13".
+      * Restart IDE (so new changes to libraries can take effect).
       * Upload via Arduino IDE.
          * making a [rosserial_arduino](http://wiki.ros.org/rosserial_arduino/Tutorials/CMake) package does not work
       * Run "rosrun rosserial_python serial_node.py _port_
