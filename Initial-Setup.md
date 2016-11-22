@@ -13,6 +13,10 @@
       * cd ~/arduino-1.6.13/libraries
       * rosrun rosserial_arduino make_libraries.py .
       * Test it out by clicking on the Arduino button on your desktop, opening the Blink example at File > Examples > 01.Basics > Blink, and uploading it to your arduino. If the orange light on it blinks, then the connection is established.
+      * [Copy Over Aeroquad Code](http://aeroquad.com/showwiki.php?title=Arduino:Uploading-via-the-Arduino-IDE&s=227ec908cc8a1e3e92406a52d4b9dc48)
+         * Copy over everything within "AeroQuad-master" to "~/arduino-1.6.13/libraries".
+            * You will need to copy everything within the "Libraries" folder inside of "AeroQuad-master" and put it within "~/arduino-1.6.13/libraries" as well. It can't be within the "Libraries" folder.
+         * When you upload code to the Arduino, you will have some warnings about improper libraries; you can remove those within "~/arduino-1.6.13/libraries".
    * AQ32
       * On a Windows machine, download MinGW MSYS: http://www.mingw.org/wiki/MSYS.
       * Clone Beetlebot to "C:\MinGW\msys\1.0\home\"_UserName_". 
