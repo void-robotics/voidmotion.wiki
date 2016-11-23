@@ -17,6 +17,8 @@
          * Copy over everything within "AeroQuad-master" to "~/arduino-1.6.13/libraries".
             * You will need to copy everything within the "Libraries" folder inside of "AeroQuad-master" and put it within "~/arduino-1.6.13/libraries" as well. It can't be within the "Libraries" folder.
          * When you upload code to the Arduino, you will have some warnings about improper libraries; you can remove those within "~/arduino-1.6.13/libraries".
+      * Test by Uploading AeroQuad code and running "rosrun rosserial_python serial_node.py port _baud:=num", where num is the appropriate baud rate located in AeroQuad.h.
+         * If there are issues, [redownload rosserial](http://answers.ros.org/question/196204/unable-to-sync-with-device-arduino-uno/).
    * AQ32
       * On a Windows machine, download MinGW MSYS: http://www.mingw.org/wiki/MSYS.
       * Clone Beetlebot to "C:\MinGW\msys\1.0\home\"_UserName_". 
