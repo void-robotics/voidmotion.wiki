@@ -23,7 +23,8 @@
       * Restart IDE (so new changes to libraries can take effect).
       * Upload via Arduino IDE.
          * making a [rosserial_arduino](http://wiki.ros.org/rosserial_arduino/Tutorials/CMake) package does not work
-      * Run "rosrun rosserial_python serial_node.py _port_
+      * Run "rosrun rosserial_python serial_node.py _port_ _baud:=num
+         * _num_ can be any usually baud rate
          * find _port_ in the Arduino IDE > Tools > Port and choosing the one next to your board
    * AQ32
       * Disconnect from Configurator.
