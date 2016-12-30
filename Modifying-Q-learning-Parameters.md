@@ -15,5 +15,3 @@
 		* Translate Previous Object: t 5 D
 			* [modification] [distance] [Down direction]
 * Modify the user parameters at q_learning/launch/simulator.launch.
-	* Clear q_learning/logs, if necessary.
-	* run: src/q_learning/scripts/Train.bash
