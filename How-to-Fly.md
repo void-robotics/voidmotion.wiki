@@ -1,4 +1,4 @@
-* Do [Initial Setup > Aeroquad](https://github.com/nathangeorge1/beetlebot/wiki/Initial-Setup) once.
+* Do [Initial Setup for Aeroquad Hardware and Controller](https://github.com/nathangeorge1/beetlebot/wiki/Initial-Setup-for-Aeroquad-Hardware-and-Controller) once.
 * Upload Binary File and Calibrate
    * Make sure the right Com Port is selected in the bottom.
    * Plug in the AQ32; and in the bottom-right hand side, click "Connect."
