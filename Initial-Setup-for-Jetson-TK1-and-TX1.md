@@ -43,3 +43,8 @@
       * bbmake init (from now on, you only need to use "bbmake")
          * if you need to clean, use "bbmake clean"
       * add "source ~/catkin_ws/src/beetlebot/devel/setup.bash" to .bashrc
+7. Install IDE: Qt Creator
+   * sudo apt-get install build-essential qt5-default qtcreator -y
+   * open with terminal: qtcreator
+      * didn't open by searching applications
+      * Remember to switch to edit mode
