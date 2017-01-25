@@ -1,6 +1,7 @@
 ### Hardware
-* [Diagram](http://elinux.org/Jetson_TK1)
-* [Documentation](http://developer.download.nvidia.com/embedded/jetson/TK1/2014-03-24/JetsonTK1_ModuleSpecification_PM375_V1.01.pdf)
+* TK1
+   * [Diagram](http://elinux.org/Jetson_TK1)
+   * [Documentation](http://developer.download.nvidia.com/embedded/jetson/TK1/2014-03-24/JetsonTK1_ModuleSpecification_PM375_V1.01.pdf)
 
 ### Communication
 * With Monitor Only
@@ -15,7 +16,7 @@
    * ssh username@ip
       * Make sure TK1 is connected to an Ethernet cable.
       * username/password by default is ubuntu/ubuntu
-      * To find ip, after initial setup, log into TK1 (instruction in Initial Setup)
+      * To find ip, after initial setup, log into the board (instruction in Initial Setup)
 * With Arduino
    * Connect an [RS232 Shield](https://www.sparkfun.com/products/13029) to an Arduino.
    * [Test the connection](https://github.com/cheydrick/Canonical-Arduino-Read/blob/master/canonicalarduinoread.c).
@@ -25,7 +26,7 @@
 
 ### Debugging
 * Black Screen
-   * Follow [Jetson TK1](https://github.com/nathangeorge1/beetlebot/wiki/Jetson-TK1) > Communication > With Monitor Only.
+   * Follow [Jetson TK1/TX1](https://github.com/nathangeorge1/beetlebot/wiki/Jetson-TK1/TX1) > Communication > With Monitor Only.
    * On a host Linux 14.04 x64 bit computer (or VM), download [Jetpack](https://developer.nvidia.com/embedded/jetpack).
    * [Install Jetpack](http://docs.nvidia.com/jetpack-l4t/2_3/index.html#developertools/mobile/jetpack/l4t/2.3/jetpack_l4t_install.htm) (flashes system)
       * Also install CUDA.
