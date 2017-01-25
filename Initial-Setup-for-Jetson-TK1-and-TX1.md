@@ -25,9 +25,9 @@
 6. Build Workspace.
    * Install ROS on Ubuntu
       * [on Host](http://wiki.ros.org/kinetic/Installation/Ubuntu)
-      * on Jetson Board
-         * git clone https://github.com/jetsonhacks/installROS.git
-         * ./installROS/installROS.sh
+      * on TK1: git clone https://github.com/jetsonhacks/installROS.git
+      * on TX1: git clone https://github.com/jetsonhacks/installROSTX1.git
+      * ./installROS/installROS.sh
    * Create a Catkin Workspace
       * cd catkin_ws/src
       * catkin_init_workspace
