@@ -8,9 +8,7 @@
       * run "sudo apt-get install ros-indigo-rosserial-arduino"
          * if needed, replace _indigo_ with the version you use
       * run "sudo apt-get install ros-indigo-rosserial"
-      * Download [Arduino Linux Arm](https://www.arduino.cc/en/Main/Software). (It can be put anywhere, but we put it in the home directory.)
-      * Unzip it, and run install.sh.
-      * cd ~/arduino-1.6.13/libraries
+      * sudo apt-get install arduino arduino-core
       * rosrun rosserial_arduino make_libraries.py .
       * Test it out by clicking on the Arduino button on your desktop, opening the Blink example at File > Examples > 01.Basics > Blink, and uploading it to your arduino. If the orange light on it blinks, then the connection is established.
       * [Copy Over Aeroquad Code](http://aeroquad.com/showwiki.php?title=Arduino:Uploading-via-the-Arduino-IDE&s=227ec908cc8a1e3e92406a52d4b9dc48)
