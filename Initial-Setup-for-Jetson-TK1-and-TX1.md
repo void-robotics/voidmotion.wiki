@@ -6,11 +6,14 @@
    * When manually inputting the IP on host, use "hostname -I" on the board while connected to wifi to find it.
 4. On the TK1 (not TX1), install the [Grinch Kernel](http://www.jetsonhacks.com/2015/05/26/install-grinch-kernel-for-l4t-21-3-on-nvidia-jetson-tk1/) (to communicate with USB peripherals).
 5. On the TK1, install [Theano](http://deeplearning.net/software/theano/install.html).
-   * install pip
-      * wget -P Downloads/ https://svn.apache.org/repos/asf/oodt/tools/oodtsite.publisher/trunk/distribute_setup.py
-      * sudo python Downloads/distribute_setup.py
-      * sudo easy_install pip
    * If necessary, install the Chromium Web Browser: sudo apt-get install chromium-browser
+   * install pip
+      * Method 1
+         * wget -P Downloads/ https://svn.apache.org/repos/asf/oodt/tools/oodtsite.publisher/trunk/distribute_setup.py
+         * sudo python Downloads/distribute_setup.py
+         * sudo easy_install pip
+      * Method 2
+         sudo apt-get install python-pip
    * sudo apt-get install python-numpy python-dev python-nose g++ libblas-dev git
    * pip install --upgrade --no-deps git+git://github.com/Theano/Theano.git --user
    * sudo apt-get build-dep python-scipy
