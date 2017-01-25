@@ -8,7 +8,7 @@
       * run "sudo apt-get install ros-indigo-rosserial-arduino"
          * if needed, replace _indigo_ with the version you use
       * run "sudo apt-get install ros-indigo-rosserial"
-      * Download the Linux Arm version. (It can be put anywhere, but we put it in the home directory.)
+      * Download [Arduino Linux Arm](https://www.arduino.cc/en/Main/Software). (It can be put anywhere, but we put it in the home directory.)
       * Unzip it, and run install.sh.
       * cd ~/arduino-1.6.13/libraries
       * rosrun rosserial_arduino make_libraries.py .
