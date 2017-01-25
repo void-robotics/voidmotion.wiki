@@ -1,10 +1,10 @@
-1. Follow [Jetson TK1](https://github.com/nathangeorge1/beetlebot/wiki/Jetson-TK1) > Communication > With Monitor Only.
+1. Follow [Jetson TK1 and TX1](https://github.com/nathangeorge1/beetlebot/wiki/Jetson-TK1-and-TX1) > Communication > With Monitor Only.
 2. On a host Linux 14.04 x64 bit computer (or VM), download [Jetpack](https://developer.nvidia.com/embedded/jetpack).
 3. On the host, [install Jetpack](http://docs.nvidia.com/jetpack-l4t/2_3/index.html#developertools/mobile/jetpack/l4t/2.3/jetpack_l4t_install.htm).
-   * Using a cable, the installation flashes the TK1 (also installs CUDA).
+   * Using a cable, the installation flashes the board (also installs CUDA).
    * NEVER UPGRADE THE UBUNTU VERSION!
-   * When manually inputting the IP, use "hostname -I" to find it.
-4. On the TK1, intall the [Grinch Kernel](http://www.jetsonhacks.com/2015/05/26/install-grinch-kernel-for-l4t-21-3-on-nvidia-jetson-tk1/) (to communicate with USB peripherals).
+   * When manually inputting the IP on host, use "hostname -I" on the board while connected to wifi to find it.
+4. On the TK1 (not TX1), install the [Grinch Kernel](http://www.jetsonhacks.com/2015/05/26/install-grinch-kernel-for-l4t-21-3-on-nvidia-jetson-tk1/) (to communicate with USB peripherals).
 5. On the TK1, install [Theano](http://deeplearning.net/software/theano/install.html).
    * install pip
       * wget -P Downloads/ https://svn.apache.org/repos/asf/oodt/tools/oodtsite.publisher/trunk/distribute_setup.py
@@ -22,7 +22,7 @@
 6. Build Workspace.
    * Install ROS on Ubuntu
       * [on Host](http://wiki.ros.org/kinetic/Installation/Ubuntu)
-      * on Jetson TK1
+      * on Jetson Board
          * git clone https://github.com/jetsonhacks/installROS.git
          * ./installROS/installROS.sh
    * Create a Catkin Workspace
