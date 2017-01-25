@@ -10,6 +10,7 @@
       * wget -P Downloads/ https://svn.apache.org/repos/asf/oodt/tools/oodtsite.publisher/trunk/distribute_setup.py
       * sudo python Downloads/distribute_setup.py
       * sudo easy_install pip
+   * If necessary, install the Chromium Web Browser: sudo apt-get install chromium-browser
    * sudo apt-get install python-numpy python-dev python-nose g++ libblas-dev git
    * pip install --upgrade --no-deps git+git://github.com/Theano/Theano.git --user
    * sudo apt-get build-dep python-scipy
