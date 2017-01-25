@@ -26,7 +26,7 @@
 
 ### Debugging
 * Black Screen
-   * Follow [Jetson TK1/TX1](https://github.com/nathangeorge1/beetlebot/wiki/Jetson-TK1/TX1) > Communication > With Monitor Only.
+   * Follow [Jetson TK1 and TX1](https://github.com/nathangeorge1/beetlebot/wiki/Jetson-TK1-and-TX1) > Communication > With Monitor Only.
    * On a host Linux 14.04 x64 bit computer (or VM), download [Jetpack](https://developer.nvidia.com/embedded/jetpack).
    * [Install Jetpack](http://docs.nvidia.com/jetpack-l4t/2_3/index.html#developertools/mobile/jetpack/l4t/2.3/jetpack_l4t_install.htm) (flashes system)
       * Also install CUDA.
