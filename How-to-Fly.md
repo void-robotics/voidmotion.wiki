@@ -23,9 +23,7 @@
       * Restart IDE (so new changes to libraries can take effect).
       * Upload via Arduino IDE.
          * making a [rosserial_arduino](http://wiki.ros.org/rosserial_arduino/Tutorials/CMake) package does not work
-      * Run "rosrun rosserial_python serial_node.py _port_ _baud:=num
-         * _num_ can be any usually baud rate
-         * find _port_ in the Arduino IDE > Tools > Port and choosing the one next to your board
+      * Run with instructions found at [Initial Setup for ROS in Arduino](https://github.com/nathangeorge1/beetlebot/wiki/Initial-Setup-for-ROS-in-Arduino).
    * AQ32
       * Disconnect from Configurator.
       * Make changes at AeroQuad _AeroQuadRootDir_/AeroQuad/AeroQuad.ino in the loop().
