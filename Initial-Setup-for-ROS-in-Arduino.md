@@ -15,5 +15,5 @@
 
 ### How to Run
 * Upload code in Arduino IDE (blue right arrow button).
-* Run "rosrun rosserial_python serial_node.py port _baud:=num", where num is the appropriate serial baud rate.
+* Run "rosrun rosserial_python serial_node.py _port:=port _baud:=num", where port is the path found in Arduino IDE > Tools Serial Port and num is the appropriate serial baud rate specified with Serial.begin(num).
    * If there are issues, [redownload rosserial](http://answers.ros.org/question/196204/unable-to-sync-with-device-arduino-uno/).
