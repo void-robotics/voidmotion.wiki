@@ -1,5 +1,5 @@
 ## Introduction
-* [Our Platform](https://github.com/nathangeorge1/beetlebot/wiki/Our-Platform)
+* [Our Platform](https://github.com/nathangeorge1/beetlebot/wiki/Our-Approach-to-Robot-Autonomy)
 * [Possible Solutions](https://github.com/nathangeorge1/beetlebot/wiki/Possible-Solutions)
 
 ## Main Guides
