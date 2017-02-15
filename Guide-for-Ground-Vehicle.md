@@ -15,3 +15,25 @@
 * Install [Caffe SSD](https://myurasov.github.io/2016/11/27/ssd-tx1.html).
    * Don't uncomment cuDNN unless you switch to version 5.0, because the default version (5.1) is not working.
    * Some dependencies don't download properly, which can be found on the [main installation page](http://caffe.berkeleyvision.org/installation.html#compilation) and you can search for more bugs at [Google Groups](https://groups.google.com/forum/#!forum/caffe-users).
+
+### Setup for SLAM
+* Install [Pangolin](https://github.com/stevenlovegrove/Pangolin).
+   * sudo apt-get install libglew-dev
+   * cd ~
+   * git clone https://github.com/stevenlovegrove/Pangolin.git
+   * cd Pangolin
+   * mkdir build
+   * cd build
+   * cmake ..
+   * make -j2
+      * will most likely crash if using `-j` or something higher
+* [There are more required dependencies.]
+* Build [ORB_SLAM2](https://github.com/raulmur/ORB_SLAM2)
+   * git clone https://github.com/raulmur/ORB_SLAM2.git ORB_SLAM2
+   * cd ORB_SLAM2
+   * add `find_package(Qt5Core)` and `find_package(Qt5Widgets)` below `project(...)` within ORB_SLAM2/CMakeLists.txt and ORB_SLAM2/Thirdparty/DBoW2/CMakeLists.txt
+   * within ORB_SLAM2/build.sh, change all 3 instances of `cmake .. -DCMAKE_BUILD_TYPE=Release` to `sudo cmake .. -DCMAKE_BUILD_TYPE=Release -DCUDA_TOOLKIT_ROOT_DIR=/usr/local/cuda-8.0 -DCUDA_USE_STATIC_CUDA_RUNTIME=false`
+      * make sure to change the `cuda-8.0` part to your version of CUDA
+   * within ORB_SLAM2/build.sh, change all 3 instances of `make -j` to `sudo make -j2`
+   * chmod +x build.sh
+   * ./build.sh
