@@ -32,8 +32,12 @@
    * git clone https://github.com/raulmur/ORB_SLAM2.git ORB_SLAM2
    * cd ORB_SLAM2
    * add `find_package(Qt5Core)` and `find_package(Qt5Widgets)` below `project(...)` within ORB_SLAM2/CMakeLists.txt and ORB_SLAM2/Thirdparty/DBoW2/CMakeLists.txt
-   * within ORB_SLAM2/build.sh, change all 3 instances of `cmake .. -DCMAKE_BUILD_TYPE=Release` to `sudo cmake .. -DCMAKE_BUILD_TYPE=Release -DCUDA_TOOLKIT_ROOT_DIR=/usr/local/cuda-8.0 -DCUDA_USE_STATIC_CUDA_RUNTIME=false`
-      * make sure to change the `cuda-8.0` part to your version of CUDA
+   * within ORB_SLAM2/build.sh, change all 3 instances of `cmake .. -DCMAKE_BUILD_TYPE=Release` to `sudo cmake .. -DCMAKE_BUILD_TYPE=Release -DCUDA_TOOLKIT_ROOT_DIR=/usr/local/cuda-8.0 -DCUDA_USE_STATIC_CUDA_RUNTIME=false -DOpenCV_DIR=/opt/ros/kinetic`
+      * make sure to change the `cuda-8.0` part to your version of CUDA and the `kinetic` part to your distro
    * within ORB_SLAM2/build.sh, change all 3 instances of `make -j` to `sudo make -j2`
    * chmod +x build.sh
    * ./build.sh
+   * Test by doing the GitHub's Readme Part 5. Stereo Examples's EuRoC Dataset Machine Hall 01 ASL Format.
+   * chmod +x ros_build.sh
+   * ./ros_build.sh
+   * Test by doing the GitHub's Readme Part 7. ROS Examples's Running Stereo Node EuRoC Dataset Machine Hall 01 Rosbag Format.
