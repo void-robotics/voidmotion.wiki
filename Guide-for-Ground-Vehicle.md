@@ -39,5 +39,5 @@
    * ./build.sh
    * Test by doing the GitHub's Readme Part 5. Stereo Examples's EuRoC Dataset Machine Hall 01 ASL Format.
    * chmod +x ros_build.sh
-   * ./ros_build.sh
+   * ./build_ros.sh
    * Test by doing the GitHub's Readme Part 7. ROS Examples's Running Stereo Node EuRoC Dataset Machine Hall 01 Rosbag Format.
