@@ -22,7 +22,9 @@
       * use pip install Theano --user if you don't have sudo access
    * [Configure Theano](http://deeplearning.net/software/theano/library/config.html) by adding "export THEANO_FLAGS=mode=FAST_RUN,device=gpu,floatX=float32" to your .bashrc.
    * [Test Theano](http://deeplearning.net/software/theano/tutorial/using_gpu.html)
-6. Build Workspace.
+6. Install Other Dependencies
+   * sudo apt-get install libopencv-dev
+7. Build Workspace.
    * Install ROS on Ubuntu
       * [on Host](http://wiki.ros.org/kinetic/Installation/Ubuntu)
       * on TK1: git clone https://github.com/jetsonhacks/installROS.git
@@ -44,7 +46,7 @@
          * if you need to clean, use "bbmake clean"
       * add "source ~/catkin_ws/src/beetlebot/devel/setup.bash" to .bashrc
       * bbmake
-7. Optional: Install IDE Qt Creator
+8. Optional: Install IDE Qt Creator
    * sudo apt-get install build-essential qt5-default qtcreator -y
    * open with terminal: qtcreator
       * didn't open by searching applications
