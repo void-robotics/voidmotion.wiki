@@ -1,14 +1,1 @@
-### Navigating Indoors to Pick Up Objects
-* Navigation
-   * Controls
-      * Accuracy: Neural Network States/Actions offers a more complete mapping of control space than PID
-   * Path Planning
-      * Computation Speed: Q Learning doesn't require a map
-      * Path Accuracy: re-routes for obstacles automatically
-      * Less Coding Time: easy to upgrade sensors, no path planning code
-* Manipulation
-   * Path Planning
-      * Less Coding Time: no manipulation code
-
-### Flowchart
-![](https://github.com/nathangeorge1/beetlebot/blob/master/resources/Beetlebot%20Overall%20Plan.png)
+![](https://xcmhsq-sn3301.files.1drv.com/y4mTj-Z9J4w6poZsTDzLGeTnaDCMT4JmHS8gsx0fxfbVWgl9p0T3-w9Qnuc-KRcs6VdoPHsR-Vo9zz0qBACFSsXZZYmFv7TlM3fkyS64cgdSYFNmR40z6V3lmq5BGqlPEHtX7nJxcXCKeo-ylGAAIRdVeoYX_8JHa4LRwXVGxu1ELgmoaxGquSKfVK8264zk5Y4iMlEKb_Suyjf26H3izf3tw?width=3704&height=2203&cropmode=none)
