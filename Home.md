@@ -1,6 +1,5 @@
 ## Introduction
 * [Our Approach to Robot Autonomy](https://github.com/nathangeorge1/beetlebot/wiki/Our-Approach-to-Robot-Autonomy)
-* [Possible Solutions](https://github.com/nathangeorge1/beetlebot/wiki/Possible-Solutions)
 
 ## Main Guides
 * [How to Fly](https://github.com/nathangeorge1/beetlebot/wiki/How-to-Fly)
