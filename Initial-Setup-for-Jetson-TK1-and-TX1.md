@@ -1,4 +1,4 @@
-1. Follow [Jetson TK1 and TX1](https://github.com/nathangeorge1/beetlebot/wiki/Jetson-TK1-and-TX1) > Communication > With Monitor Only.
+1. Follow [Jetson TK1 and TX1](https://github.com/nathangeorge1/newmind/wiki/Jetson-TK1-and-TX1) > Communication > With Monitor Only.
 2. On a host Linux 14.04 x64 bit computer (or VM), download [Jetpack](https://developer.nvidia.com/embedded/jetpack).
 3. On the host, [install Jetpack](http://docs.nvidia.com/jetpack-l4t/2_3/index.html#developertools/mobile/jetpack/l4t/2.3/jetpack_l4t_install.htm).
    * Using a cable, the installation flashes the board (also installs CUDA).
@@ -37,14 +37,14 @@
       * catkin_make
       * [add "source ~/catkin_ws/devel/setup.bash" to .bashrc (in home directory)]
       * [open new tab (to source variables)]
-   * Cloning Beetlebot
+   * Cloning Newmind
       * cd catkin_ws/src
-      * git clone https://github.com/nathangeorge1/beetlebot.git
-      * add "alias bbmake='/home/[your username]/catkin_ws/src/beetlebot/bbmake.sh'" to .bashrc
+      * git clone https://github.com/nathangeorge1/newmind.git
+      * add "alias bbmake='/home/[your username]/catkin_ws/src/newmind/bbmake.sh'" to .bashrc
       * [open new tab (to source variables)]
       * bbmake init (from now on, you only need to use "bbmake")
          * if you need to clean, use "bbmake clean"
-      * add "source ~/catkin_ws/src/beetlebot/devel/setup.bash" to .bashrc
+      * add "source ~/catkin_ws/src/newmind/devel/setup.bash" to .bashrc
       * bbmake
 8. Optional: Install IDE Qt Creator
    * sudo apt-get install build-essential qt5-default qtcreator -y
