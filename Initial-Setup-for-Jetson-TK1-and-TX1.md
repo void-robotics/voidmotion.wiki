@@ -40,12 +40,12 @@
    * Cloning Newmind
       * cd catkin_ws/src
       * git clone https://github.com/nathangeorge1/newmind.git
-      * add "alias bbmake='/home/[your username]/catkin_ws/src/newmind/bbmake.sh'" to .bashrc
+      * add "alias nmmake='/home/[your username]/catkin_ws/src/newmind/nmmake.sh'" to .bashrc
       * [open new tab (to source variables)]
-      * bbmake init (from now on, you only need to use "bbmake")
-         * if you need to clean, use "bbmake clean"
+      * nmmake init (from now on, you only need to use "nmmake")
+         * if you need to clean, use "nmmake clean"
       * add "source ~/catkin_ws/src/newmind/devel/setup.bash" to .bashrc
-      * bbmake
+      * nmmake
 8. Optional: Install IDE Qt Creator
    * sudo apt-get install build-essential qt5-default qtcreator -y
    * open with terminal: qtcreator
