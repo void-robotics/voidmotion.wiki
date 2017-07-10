@@ -1,3 +1,33 @@
+### Virtual Machines
+1. Install Theano
+   * TODO
+2. Install Other Dependencies
+   * sudo apt-get install libopencv-dev
+3. Build Workspace.
+   * [Install ROS on Ubuntu](http://wiki.ros.org/kinetic/Installation/Ubuntu)
+   * Create a Catkin Workspace
+      * cd catkin_ws/src
+      * catkin_init_workspace
+      * cd catkin_ws
+      * catkin_make
+      * [add "source ~/catkin_ws/devel/setup.bash" to .bashrc (in home directory)]
+      * [open new tab (to source variables)]
+   * Cloning Newmind
+      * cd catkin_ws/src
+      * git clone https://github.com/nathangeorge1/newmind.git
+      * add "alias nmmake='/home/[your username]/catkin_ws/src/newmind/nmmake.sh'" to .bashrc
+      * [open new tab (to source variables)]
+      * nmmake init (from now on, you only need to use "nmmake")
+         * if you need to clean, use "nmmake clean"
+      * add "source ~/catkin_ws/src/newmind/devel/setup.bash" to .bashrc
+      * nmmake
+8. Optional: Install IDE Qt Creator
+   * sudo apt-get install build-essential qt5-default qtcreator -y
+   * open with terminal: qtcreator
+      * didn't open by searching applications
+      * Remember to switch to edit mode
+
+### Jetson Boards
 1. Follow [Jetson TK1 and TX1](https://github.com/nathangeorge1/newmind/wiki/Jetson-TK1-and-TX1) > Communication > With Monitor Only.
 2. On a host Linux 14.04 x64 bit computer (or VM), download [Jetpack](https://developer.nvidia.com/embedded/jetpack).
 3. On the host, [install Jetpack](http://docs.nvidia.com/jetpack-l4t/2_3/index.html#developertools/mobile/jetpack/l4t/2.3/jetpack_l4t_install.htm).
@@ -26,10 +56,8 @@
    * sudo apt-get install libopencv-dev
 7. Build Workspace.
    * Install ROS on Ubuntu
-      * [on Host](http://wiki.ros.org/kinetic/Installation/Ubuntu)
       * on TK1: git clone https://github.com/jetsonhacks/installROS.git
       * on TX1: git clone https://github.com/jetsonhacks/installROSTX1.git
-      * ./installROS/installROS.sh
    * Create a Catkin Workspace
       * cd catkin_ws/src
       * catkin_init_workspace
