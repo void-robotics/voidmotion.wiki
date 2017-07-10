@@ -1,0 +1,1 @@
+![](https://jgtgpg-sn3301.files.1drv.com/y4mhGqmg1gIfBtzypIqcpoMae0MO-3ZGVxpIewEfndb90y8i0n_Y6XNr7BvGeNXXqBvOIzyd887uP9VeGfGwtBB6GHSkRk_yKcA4BBYjhzLpM2qj_X6htKT4RQCXIUEOrUohXRDlvTa8kw5wB05W73I0xCOlws2zWCw8pmPWKkwywqJdd_s-XuzNB1f58hDgCe7fJvjg-IqxL1PcQicD9r5ow?width=3045&height=2442&cropmode=none)
