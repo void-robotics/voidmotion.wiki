@@ -10,6 +10,7 @@
       * catkin_init_workspace
       * cd catkin_ws
       * catkin_make
+         * if failed, run `pip install catkin_pkg`
       * [add "source ~/catkin_ws/devel/setup.bash" to .bashrc (in home directory)]
       * [open new tab (to source variables)]
    * Cloning Newmind
@@ -17,10 +18,10 @@
       * git clone https://github.com/nathangeorge1/newmind.git
       * add "alias nmmake='/home/[your username]/catkin_ws/src/newmind/nmmake.sh'" to .bashrc
       * [open new tab (to source variables)]
-      * nmmake init (from now on, you only need to use "nmmake")
+      * nmmake init (from now on, you only need to use `nmmake`)
          * if you need to clean, use "nmmake clean"
+         * if failed, run `pip install rospkg`, `sudo apt-get install python3-yaml`, and `pip install empy`
       * add "source ~/catkin_ws/src/newmind/devel/setup.bash" to .bashrc
-      * nmmake
 8. Optional: Install IDE Qt Creator
    * sudo apt-get install build-essential qt5-default qtcreator -y
    * open with terminal: qtcreator
