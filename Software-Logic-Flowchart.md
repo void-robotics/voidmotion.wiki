@@ -1,0 +1,1 @@
+![](https://lguryq-sn3301.files.1drv.com/y4mdm5iToQMo-OJkNtPuDKAWoCe8V7B-BKj-nXDvyE6Dl9xbvp3F-TfV4hl5GMQmZ3qVrLNrv0pTkpowh0-rPhEvcRHa05IuXtoidSqqMeDtZmuQfB3nJCjvvWrBi63ejyC6whv-AxC1ObP92HaaVwXQsukFN1Yhb-CrwnIEE2GZStzZe6AVXDiBx8c4MyT74BCRtAjI57PdKi7JU7m3Uhvqw?width=7082&height=3859&cropmode=none)
