@@ -1,0 +1,1 @@
+![](https://lgsqvq-sn3301.files.1drv.com/y4m-4SBuzmK1Goj0odbzyVEu4m8PLFC-OOip4m91s9lGZ53b-3J3K_o5bT8FrdcObflUoNpbjnmxE6iLf0kl22hXTdhjEC8AiOeuYJOQlyybf_7wycgb9qraft9vNzq6KdMAQxYUWuDk1e_YakBdIMoXyRfxpkMB87yDWZvsI4LofRBGCkPHXNHY-hnXVwuuhSVvHCZeFekiF7aWb6KF_Pw_Q?width=4340&height=1674&cropmode=none)
