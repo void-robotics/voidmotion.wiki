@@ -21,6 +21,7 @@
       * nmmake init (from now on, you only need to use `nmmake`)
          * if you need to clean, use "nmmake clean"
          * if failed, run `pip install rospkg`, `sudo apt-get install python3-yaml`, and `pip install empy`
+      * `nmmake`
       * add "source ~/catkin_ws/src/newmind/devel/setup.bash" to .bashrc
 8. Optional: Install IDE Qt Creator
    * sudo apt-get install build-essential qt5-default qtcreator -y
