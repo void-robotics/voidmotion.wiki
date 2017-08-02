@@ -1,3 +1,5 @@
+[Introductory Video](https://1drv.ms/v/s!AtMnE-c8_U50ikhNC_SMQdy3ALNT)
+
 ### Virtual Machines
 1. Install Theano
    * TODO
