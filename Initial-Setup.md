@@ -2,7 +2,7 @@
 
 ### Virtual Machines
 1. Install Theano
-   * TODO
+   * `conda install theano`
 2. Install Other Dependencies
    * sudo apt-get install libopencv-dev
 3. Build Workspace.
