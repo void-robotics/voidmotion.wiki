@@ -67,9 +67,13 @@
 8. Optional: Install IDE Qt Creator
    * sudo apt-get install build-essential qt5-default qtcreator -y
    * Install [ROS-Qtcreator plugin](https://github.com/ros-industrial/ros_qtc_plugin/wiki/1.-How-to-Install-(Users))
-   * Watch how to [import a Catkin workspace](https://www.youtube.com/watch?v=GqBzI7O9h8A) and how to [configure run/build settings](https://www.youtube.com/watch?v=5Y9Bz3nh0g0)
-   * If the above didn't work, use these instructions to import a Catkin workspace.
-      * In a terminal, run `catkin_make` at `~/catkin_ws`.
-      * QtCreator > Edit > [Sidebar] > right-click `catkin_ws` > Build
-      * QtCreator > Edit > [Sidebar] > right-click `catkin_ws` > Reload Project Build 
+   * Import Workspace and configure build/run settings
+      * Watch how to [import a Catkin workspace](https://www.youtube.com/watch?v=GqBzI7O9h8A) and how to [configure run/build settings](https://www.youtube.com/watch?v=5Y9Bz3nh0g0)
+      * If the above didn't work, use these instructions to import a Catkin workspace.
+         * In a terminal, run `catkin_make` at `~/catkin_ws`.
+         * QtCreator > Edit > [Sidebar] > right-click `catkin_ws` > Build
+         * QtCreator > Edit > [Sidebar] > right-click `catkin_ws` > Reload Project Build 
+   * Setup Debugger
+      * Follow instructions [3.1](https://github.com/ros-industrial/ros_qtc_plugin/wiki/3.-Setup-Qt-Creator-for-ROS).
+      * Follow instructions [4.1](https://github.com/ros-industrial/ros_qtc_plugin/wiki/4.-Debugging-Catkin-Workspace).
 
