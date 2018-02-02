@@ -56,7 +56,7 @@
    * Cloning Newmind
       * `cd catkin_ws/src`
       * `git clone https://github.com/nathangeorge1/newmind.git`
-      * add `alias nmmake='/home/[your username]/catkin_ws/src/newmind/nmmake.sh'` to .bashrc
+      * add `alias nmmake='/home/[your username]/catkin_ws/src/newmind/scripts/nmmake.sh'` to .bashrc
       * open new tab (to source variables)
       * Change all instances of `nathan` located at `src/util/include/util/Const.hpp` with your VM's username
       * `nmmake init` (from now on, you only need to use `nmmake`)
