@@ -1,1 +1,1 @@
-All important information is linked in the README.txt
+All important information is linked in the [README.txt](https://github.com/nathangeorge1/newmind).
